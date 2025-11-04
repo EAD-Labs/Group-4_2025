@@ -8,3 +8,4 @@ PyPDF2==3.0.1
 requests==2.31.0
 matplotlib==3.7.2
 qrcode==7.4.2
+dj-database-url==2.1.0
